@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f3fb;
+  color: #231a33;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+
+header {
+  background: linear-gradient(135deg, #6d28d9, #a855f7);
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+header p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+header .date {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e6dff2;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* Add student row */
+.add {
+  display: flex;
+  gap: 10px;
+}
+
+.add input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  font-size: 1rem;
+  border: 1px solid #e6dff2;
+  border-radius: 8px;
+}
+
+.add input:focus {
+  outline: 2px solid #a855f7;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.add button {
+  background: #6d28d9;
+  color: #ffffff;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  margin: 8px 0 0;
+  min-height: 1.1em;
+}
+
+/* Counts */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  text-align: center;
+}
+
+.summary div {
+  border-radius: 10px;
+  padding: 12px 6px;
+  background: #f6f3fb;
+  border: 1px solid #e6dff2;
+}
+
+.summary strong {
+  display: block;
+  font-size: 1.7rem;
+}
+
+.summary span {
+  font-size: 0.85rem;
+  color: #6b6280;
+}
+
+#presentCount { color: #15803d; }
+#absentCount  { color: #b91c1c; }
+
+/* Percentage bar */
+.percent-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.bar {
+  height: 14px;
+  background: #ece6f5;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.message {
+  margin: 10px 0 0;
+  text-align: center;
+  font-weight: 600;
+  color: #6b6280;
+}
+
+/* Action buttons */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.btn-all   { background: #6d28d9; color: #ffffff; }
+.btn-reset { background: transparent; color: #6d28d9; border: 1px solid #6d28d9; }
+
+/* Student list */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6dff2;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.name {
+  flex: 1 1 140px;
+  font-weight: 600;
+}
+
+.badge {
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f6f3fb;
+  color: #6b6280;
+  border: 1px solid #e6dff2;
+}
+
+.badge.present {
+  background: #dcfce7;
+  color: #15803d;
+  border-color: transparent;
+}
+
+.badge.absent {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-color: transparent;
+}
+
+.btn-p { background: #dcfce7; color: #15803d; }
+.btn-a { background: #fee2e2; color: #b91c1c; }
+.btn-r { background: transparent; color: #6b6280; border: 1px solid #e6dff2; }
+
+.empty {
+  text-align: center;
+  color: #6b6280;
+  padding: 18px 0;
+}

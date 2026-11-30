@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Attendance Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header> 
+    <h1>KIET Deemed to be University</h1>
+    <p>Student Attendance Management</p>
+    <p class="date" id="today"></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="add">
+        <input type="text" id="studentName" placeholder="Enter student name" maxlength="60">
+        <button id="addBtn">Add Student</button>
+      </div>
+      <p class="error" id="error"></p>
+    </section>
+
+    <section class="card summary">
+      <div><strong id="totalCount">0</strong><span>Total</span></div>
+      <div><strong id="presentCount">0</strong><span>Present</span></div>
+      <div><strong id="absentCount">0</strong><span>Absent</span></div>
+    </section>
+
+    <section class="card">
+      <div class="percent-row">
+        <span>Attendance</span>
+        <strong id="percentText">0%</strong>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" id="barFill"></div>
+      </div>
+      <p class="message" id="message">Add students to begin.</p>
+    </section>
+
+    <section class="card">
+      <div class="actions">
+        <button class="btn-all" id="allPresentBtn">Mark All Present</button>
+        <button class="btn-reset" id="resetBtn">Reset Attendance</button>
+      </div>
+      <ul id="studentList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
